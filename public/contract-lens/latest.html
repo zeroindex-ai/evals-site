@@ -47,12 +47,12 @@
       <header>
     <h1>contract-lens eval results</h1>
     <div class="meta">
-      <span>Generated: <code>2026-12-12T06:54:26.738Z</code></span>
+      <span>Generated: <code>2026-12-13T05:29:38.232Z</code></span>
       <span>Judge: <code>none</code></span>
       <span>Items: 8</span>
       <span>Errored: 0</span>
     </div>
-    <div class="pass-rate ok">87.5% <small>/ threshold 75%</small></div>
+    <div class="pass-rate ok">100.0% <small>/ threshold 75%</small></div>
   </header>
 
   <h2>By category</h2>
@@ -90,8 +90,8 @@
       </tr>
 <tr>
         <td><code>letter</code></td>
-        <td class="num">0/1</td>
-        <td class="num">0%</td>
+        <td class="num">1/1</td>
+        <td class="num">100%</td>
       </tr>
 <tr>
         <td><code>non-contract</code></td>
@@ -100,41 +100,10 @@
       </tr></tbody>
   </table>
   
-        <h2>Failures (1)</h2>
-        
-    <details open>
-      <summary class="fail">✗ <code>letter-agreement</code> · letter · letter-agreement</summary>
-      
-    <div class="body">
-      <div class="field"><span class="field-label">Question:</span> letter-agreement</div>
-      <div class="field"><span class="field-label">Category:</span> <code>letter</code></div>
-      
-      
-      
-      <div class="field"><span class="field-label">Total ms:</span> <code>11402</code></div>
-      <div class="field"><span class="field-label">Checks:</span><div style="margin-top:6px"><div><span class="tag ok">document_type: ok</span> </div>
-<div><span class="tag fail">parties: fail</span> <code>{&quot;missing&quot;:[&quot;Tessellate&quot;],&quot;extracted&quot;:&quot;Harbor Lane Advisors • Harbor Lane Advisors&quot;}</code></div>
-<div><span class="tag ok">key_facts: ok</span> </div>
-<div><span class="tag ok">must_not: ok</span> </div>
-<div><span class="tag ok">citations_verified: ok</span> </div></div></div>
-      <div class="field"><span class="field-label">Judge:</span> <span class="tag muted">none</span></div>
-      <div class="field"><span class="field-label">Answer text:</span></div>
-      <div class="text">Type: Advisory Services Engagement Letter
-Summary: This engagement letter formalizes Harbor Lane Advisors&#39; agreement to provide go-to-market advisory services to Tessellate Media, Inc., effective February 10, 2026. It defines the scope of work and establishes a monthly fee of USD $8,000, invoiced monthly and payable on receipt.
-Parties: Harbor Lane Advisors (Advisor) [exact]; Harbor Lane Advisors (Advisor) [exact]
-Effective Date: February 10, 2026 [normalized]
-Monthly Fee: USD $8,000 per month [exact]
-Payment Terms: Payable on receipt [exact]
-Scope of Services: Go-to-market strategy advisory, including market positioning, pricing guidance, and a recommended channel plan [normalized]
-Deliverables: Working sessions and a written summary of recommendations [normalized]
-Billing Frequency: Monthly [exact]
-Advisor Signatory: Nadia Brooks, Principal [exact]</div>
-    </div>
-    </details>
   
-        <h2>Passing (7)</h2>
+        <h2>Passing (8)</h2>
         <details>
-          <summary class="pass">Show 7 passing items</summary>
+          <summary class="pass">Show 8 passing items</summary>
           <div class="body">
             <table>
               <thead><tr><th>ID</th><th>Category</th><th>Question</th><th>Total ms</th></tr></thead>
@@ -142,43 +111,49 @@ Advisor Signatory: Nadia Brooks, Principal [exact]</div>
     <td><code>mutual-nda</code></td>
     <td>nda</td>
     <td>mutual-nda</td>
-    <td class="num">24891ms</td>
+    <td class="num">19362ms</td>
   </tr>
 <tr>
     <td><code>employment-agreement</code></td>
     <td>employment</td>
     <td>employment-agreement</td>
-    <td class="num">17380ms</td>
+    <td class="num">14787ms</td>
   </tr>
 <tr>
     <td><code>consulting-msa</code></td>
     <td>msa</td>
     <td>consulting-msa</td>
-    <td class="num">24158ms</td>
+    <td class="num">24273ms</td>
   </tr>
 <tr>
     <td><code>fixed-fee-sow</code></td>
     <td>sow</td>
     <td>fixed-fee-sow</td>
-    <td class="num">23903ms</td>
+    <td class="num">24741ms</td>
   </tr>
 <tr>
     <td><code>saas-order-form</code></td>
     <td>order-form</td>
     <td>saas-order-form</td>
-    <td class="num">19356ms</td>
+    <td class="num">21413ms</td>
   </tr>
 <tr>
     <td><code>contributor-license-agreement</code></td>
     <td>cla</td>
     <td>contributor-license-agreement</td>
-    <td class="num">16997ms</td>
+    <td class="num">16990ms</td>
+  </tr>
+<tr>
+    <td><code>letter-agreement</code></td>
+    <td>letter</td>
+    <td>letter-agreement</td>
+    <td class="num">11093ms</td>
   </tr>
 <tr>
     <td><code>purchase-invoice</code></td>
     <td>non-contract</td>
     <td>purchase-invoice</td>
-    <td class="num">13392ms</td>
+    <td class="num">13954ms</td>
   </tr></tbody>
             </table>
           </div>
